@@ -1,0 +1,231 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - list
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Login" [ref=e9] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/login
+          - generic [ref=e10]: 
+          - text: Login
+      - listitem [ref=e11]:
+        - text: "|"
+        - link " Sign Up" [ref=e12] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/register
+          - generic [ref=e13]: 
+          - text: Sign Up
+  - navigation [ref=e17]:
+    - link "Charity Fundraising Platform" [ref=e18] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000
+    - list [ref=e20]:
+      - listitem [ref=e21]:
+        - link "Home" [ref=e22] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+      - listitem [ref=e23]:
+        - link "About" [ref=e24] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/about
+      - listitem [ref=e25]:
+        - link "Events" [ref=e26] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/events
+      - listitem [ref=e27]:
+        - link "Causes" [ref=e28] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/causes
+      - listitem [ref=e29]:
+        - link "Fundraisers" [ref=e30] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/fundraisers
+      - listitem [ref=e31]:
+        - link "Impact" [ref=e32] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/impact
+      - listitem [ref=e33]:
+        - link "Volunteers" [ref=e34] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/volunteers
+      - listitem [ref=e35]:
+        - button "Gallery" [ref=e36] [cursor=pointer]
+      - listitem [ref=e37]:
+        - link "FAQ" [ref=e38] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/faqs
+      - listitem [ref=e39]:
+        - link "Blog" [ref=e40] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/blog
+      - listitem [ref=e41]:
+        - link "Contact" [ref=e42] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+  - generic [ref=e46]:
+    - heading "Support Help Medical Emergency" [level=2] [ref=e47]
+    - list [ref=e49]:
+      - listitem [ref=e50]:
+        - link "Home" [ref=e51] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+      - listitem [ref=e52]:
+        - text: ">"
+        - link "Fundraisers" [ref=e53] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/fundraisers
+      - listitem [ref=e54]:
+        - text: ">"
+        - link "Help Medical Emergency" [ref=e55] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/fundraiser/help-medical-emergency
+      - listitem [ref=e56]: "> Donate"
+  - generic [ref=e59]:
+    - generic [ref=e62]:
+      - generic [ref=e64]:
+        - img "Help Medical Emergency" [ref=e66]
+        - generic [ref=e67]:
+          - heading "Help Medical Emergency" [level=5] [ref=e68]
+          - paragraph [ref=e69]: Urgent medical support needed
+          - text: ₹25,000 raised of ₹100,000
+      - heading "Enter Donation Amount" [level=4] [ref=e72]
+      - generic [ref=e74]:
+        - button "₹500" [active] [ref=e76] [cursor=pointer]
+        - button "₹1,000" [ref=e78] [cursor=pointer]
+        - button "₹2,500" [ref=e80] [cursor=pointer]
+        - button "₹5,000" [ref=e82] [cursor=pointer]
+        - button "₹10,000" [ref=e84] [cursor=pointer]
+        - button "₹25,000" [ref=e86] [cursor=pointer]
+      - generic [ref=e87]:
+        - generic [ref=e88]: Or enter custom amount
+        - generic [ref=e89]:
+          - generic [ref=e90]: ₹
+          - spinbutton [ref=e91]
+        - text: "Minimum donation: ₹100"
+      - generic [ref=e92]:
+        - heading "Your Information" [level=5] [ref=e93]
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Full Name *
+            - textbox [ref=e97]
+          - generic [ref=e98]:
+            - generic [ref=e99]: Email Address *
+            - textbox [ref=e100]
+        - generic [ref=e101]:
+          - generic [ref=e102]: Phone Number (Optional)
+          - textbox [ref=e103]
+        - generic [ref=e104]:
+          - generic [ref=e105]: Message of Support (Optional)
+          - textbox "Share a message of support..." [ref=e106]
+        - generic [ref=e108]:
+          - checkbox "Donate anonymously" [ref=e109]
+          - generic [ref=e110]: Donate anonymously
+        - heading "Payment Method" [level=5] [ref=e111]
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - radio " Credit/Debit Card (Stripe)" [checked] [ref=e114]
+            - generic [ref=e115]:
+              - generic [ref=e116]: 
+              - text: Credit/Debit Card (Stripe)
+          - generic [ref=e117]:
+            - radio " PayPal" [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e120]: 
+              - text: PayPal
+          - generic [ref=e121]:
+            - radio " UPI / Cards / Net Banking (Razorpay)" [ref=e122]
+            - generic [ref=e123]:
+              - generic [ref=e124]: 
+              - text: UPI / Cards / Net Banking (Razorpay)
+        - generic [ref=e125]:
+          - alert
+        - generic [ref=e128]:
+          - generic [ref=e129]: 
+          - text: A 5% platform fee and payment processing fees will be deducted from your donation.
+        - button " Donate Now" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]: 
+          - text: Donate Now
+        - generic [ref=e134]:
+          - generic [ref=e135]: 
+          - text: Your payment is secure and encrypted
+    - generic [ref=e136]:
+      - generic [ref=e137]:
+        - heading " Why Donate?" [level=5] [ref=e139]:
+          - generic [ref=e140]: 
+          - text: Why Donate?
+        - list [ref=e142]:
+          - listitem [ref=e143]:
+            - generic [ref=e144]: 
+            - text: Make a direct impact
+          - listitem [ref=e145]:
+            - generic [ref=e146]: 
+            - text: 80G tax exemption available
+          - listitem [ref=e147]:
+            - generic [ref=e148]: 
+            - text: Secure payment processing
+          - listitem [ref=e149]:
+            - generic [ref=e150]: 
+            - text: Instant donation receipt
+          - listitem [ref=e151]:
+            - generic [ref=e152]: 
+            - text: Track campaign progress
+      - generic [ref=e154]:
+        - heading "Recent Donors" [level=6] [ref=e155]
+        - paragraph [ref=e156]: Be the first to donate!
+  - generic [ref=e159]:
+    - generic [ref=e161]:
+      - heading "Important Pages" [level=2] [ref=e162]
+      - list [ref=e163]:
+        - listitem [ref=e164]:
+          - link " Home" [ref=e165] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - generic [ref=e166]: 
+            - text: Home
+        - listitem [ref=e167]:
+          - link " Causes" [ref=e168] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/causes
+            - generic [ref=e169]: 
+            - text: Causes
+        - listitem [ref=e170]:
+          - link " Events" [ref=e171] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/events
+            - generic [ref=e172]: 
+            - text: Events
+        - listitem [ref=e173]:
+          - link " Volunteers" [ref=e174] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/volunteers
+            - generic [ref=e175]: 
+            - text: Volunteers
+        - listitem [ref=e176]:
+          - link " Blog" [ref=e177] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blog
+            - generic [ref=e178]: 
+            - text: Blog
+    - generic [ref=e180]:
+      - heading "Useful Links" [level=2] [ref=e181]
+      - list [ref=e182]:
+        - listitem [ref=e183]:
+          - link " FAQ" [ref=e184] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/faqs
+            - generic [ref=e185]: 
+            - text: FAQ
+        - listitem [ref=e186]:
+          - link " Terms and Conditions" [ref=e187] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/terms-and-conditions
+            - generic [ref=e188]: 
+            - text: Terms and Conditions
+        - listitem [ref=e189]:
+          - link " Privacy Policy" [ref=e190] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/privacy-policy
+            - generic [ref=e191]: 
+            - text: Privacy Policy
+        - listitem [ref=e192]:
+          - link " About Us" [ref=e193] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/about
+            - generic [ref=e194]: 
+            - text: About Us
+        - listitem [ref=e195]:
+          - link " Contact" [ref=e196] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/contact
+            - generic [ref=e197]: 
+            - text: Contact
+    - generic [ref=e199]:
+      - heading "Contact" [level=2] [ref=e200]
+      - list
+    - generic [ref=e202]:
+      - heading "Newsletter" [level=2] [ref=e203]
+      - paragraph [ref=e204]: "To get the latest news from our website, please subscribe us here:"
+      - generic [ref=e205]:
+        - textbox "Email Address" [ref=e207]
+        - button "Subscribe Now" [ref=e209] [cursor=pointer]
+  - generic [ref=e214]: © 2026 All Rights Reserved
+  - text: 
+```

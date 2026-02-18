@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSRF Diagnostic Tool</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .diagnostic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .card {
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        .card h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: auto;
+        }
+        .status.good { background: #4caf50; color: white; }
+        .status.warning { background: #ff9800; color: white; }
+        .status.error { background: #f44336; color: white; }
+        .info-line {
+            padding: 8px 0;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 14px;
+        }
+        .info-line:last-child { border-bottom: none; }
+        .info-label {
+            color: #666;
+            font-weight: 600;
+            display: inline-block;
+            width: 150px;
+        }
+        .info-value {
+            color: #333;
+            font-family: 'Courier New', monospace;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 10px 0 0;
+            transition: background 0.3s;
+        }
+        button:hover { background: #5568d3; }
+        .actions {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+        }
+        .log {
+            background: #1e1e1e;
+            color: #00ff00;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            margin-top: 20px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        .log-line { margin: 5px 0; }
+        .icon { font-size: 24px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 CSRF Diagnostic Tool</h1>
+        <p class="subtitle">Check your website's CSRF token and cache configuration</p>
+
+        <div class="diagnostic-grid">
+            <!-- CSRF Token Status -->
+            <div class="card" id="csrfCard">
+                <h3>
+                    <span class="icon">🔐</span>
+                    CSRF Token
+                    <span class="status" id="csrfStatus">Checking...</span>
+                </h3>
+                <div class="info-line">
+                    <span class="info-label">Meta Tag:</span>
+                    <span class="info-value" id="csrfMetaTag">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Token Value:</span>
+                    <span class="info-value" id="csrfValue">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Token Length:</span>
+                    <span class="info-value" id="csrfLength">-</span>
+                </div>
+            </div>
+
+            <!-- Service Worker Status -->
+            <div class="card" id="swCard">
+                <h3>
+                    <span class="icon">⚙️</span>
+                    Service Worker
+                    <span class="status" id="swStatus">Checking...</span>
+                </h3>
+                <div class="info-line">
+                    <span class="info-label">Registered:</span>
+                    <span class="info-value" id="swRegistered">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Active:</span>
+                    <span class="info-value" id="swActive">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Scope:</span>
+                    <span class="info-value" id="swScope">-</span>
+                </div>
+            </div>
+
+            <!-- Cache Status -->
+            <div class="card" id="cacheCard">
+                <h3>
+                    <span class="icon">💾</span>
+                    Browser Cache
+                    <span class="status" id="cacheStatus">Checking...</span>
+                </h3>
+                <div class="info-line">
+                    <span class="info-label">Total Caches:</span>
+                    <span class="info-value" id="cacheCount">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Cache Names:</span>
+                    <span class="info-value" id="cacheNames">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Has Old Cache:</span>
+                    <span class="info-value" id="hasOldCache">-</span>
+                </div>
+            </div>
+
+            <!-- Local Storage -->
+            <div class="card" id="storageCard">
+                <h3>
+                    <span class="icon">📦</span>
+                    Local Storage
+                    <span class="status" id="storageStatus">Checking...</span>
+                </h3>
+                <div class="info-line">
+                    <span class="info-label">Items:</span>
+                    <span class="info-value" id="storageItems">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Size:</span>
+                    <span class="info-value" id="storageSize">-</span>
+                </div>
+                <div class="info-line">
+                    <span class="info-label">Session Items:</span>
+                    <span class="info-value" id="sessionItems">-</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <h3>Quick Actions</h3>
+            <button onclick="clearAllCaches()">🗑️ Clear All Caches</button>
+            <button onclick="unregisterServiceWorker()">🔌 Unregister Service Worker</button>
+            <button onclick="testCSRF()">🧪 Test CSRF Token</button>
+            <button onclick="downloadReport()">📥 Download Report</button>
+            <button onclick="window.location.reload()">🔄 Refresh Page</button>
+        </div>
+
+        <div class="log" id="log">
+            <div class="log-line">✓ Diagnostic tool loaded</div>
+        </div>
+    </div>
+
+    <script>
+        const log = (message, type = 'info') => {
+            const logEl = document.getElementById('log');
+            const icon = type === 'success' ? '✓' : type === 'error' ? '✗' : 'ℹ';
+            const line = document.createElement('div');
+            line.className = 'log-line';
+            line.textContent = `${icon} ${new Date().toLocaleTimeString()} - ${message}`;
+            logEl.appendChild(line);
+            logEl.scrollTop = logEl.scrollHeight;
+        };
+
+        const checkCSRF = () => {
+            const metaTag = document.querySelector('meta[name="csrf-token"]');
+            const csrfValue = metaTag ? metaTag.getAttribute('content') : null;
+            
+            document.getElementById('csrfMetaTag').textContent = metaTag ? 'Found ✓' : 'Missing ✗';
+            document.getElementById('csrfValue').textContent = csrfValue ? csrfValue.substring(0, 20) + '...' : 'None';
+            document.getElementById('csrfLength').textContent = csrfValue ? csrfValue.length + ' chars' : '0';
+            
+            const status = document.getElementById('csrfStatus');
+            if (metaTag && csrfValue && csrfValue.length === 40) {
+                status.textContent = 'Good';
+                status.className = 'status good';
+                log('CSRF token found and valid', 'success');
+            } else {
+                status.textContent = 'Error';
+                status.className = 'status error';
+                log('CSRF token missing or invalid', 'error');
+            }
+        };
+
+        const checkServiceWorker = async () => {
+            if ('serviceWorker' in navigator) {
+                const registrations = await navigator.serviceWorker.getRegistrations();
+                const active = registrations.length > 0 && registrations[0].active;
+                
+                document.getElementById('swRegistered').textContent = registrations.length > 0 ? 'Yes' : 'No';
+                document.getElementById('swActive').textContent = active ? 'Yes' : 'No';
+                document.getElementById('swScope').textContent = active ? registrations[0].scope : 'None';
+                
+                const status = document.getElementById('swStatus');
+                if (registrations.length > 0) {
+                    status.textContent = 'Active';
+                    status.className = 'status good';
+                    log(`Service worker active: ${registrations[0].scope}`, 'info');
+                } else {
+                    status.textContent = 'None';
+                    status.className = 'status good';
+                    log('No service worker registered', 'info');
+                }
+            } else {
+                document.getElementById('swRegistered').textContent = 'Not Supported';
+                log('Service workers not supported', 'info');
+            }
+        };
+
+        const checkCache = async () => {
+            if ('caches' in window) {
+                const cacheNames = await caches.keys();
+                const hasOld = cacheNames.some(name => name.includes('v1'));
+                
+                document.getElementById('cacheCount').textContent = cacheNames.length;
+                document.getElementById('cacheNames').textContent = cacheNames.length > 0 ? cacheNames.join(', ') : 'None';
+                document.getElementById('hasOldCache').textContent = hasOld ? 'Yes (needs clearing)' : 'No';
+                
+                const status = document.getElementById('cacheStatus');
+                if (hasOld) {
+                    status.textContent = 'Warning';
+                    status.className = 'status warning';
+                    log('Old cache detected (v1) - should be cleared', 'error');
+                } else {
+                    status.textContent = 'Good';
+                    status.className = 'status good';
+                    log(`${cacheNames.length} cache(s) found, all up to date`, 'success');
+                }
+            }
+        };
+
+        const checkStorage = () => {
+            const localItems = localStorage.length;
+            const sessionItems = sessionStorage.length;
+            let localSize = 0;
+            
+            for (let key in localStorage) {
+                if (localStorage.hasOwnProperty(key)) {
+                    localSize += localStorage[key].length + key.length;
+                }
+            }
+            
+            document.getElementById('storageItems').textContent = localItems;
+            document.getElementById('storageSize').textContent = (localSize / 1024).toFixed(2) + ' KB';
+            document.getElementById('sessionItems').textContent = sessionItems;
+            
+            const status = document.getElementById('storageStatus');
+            status.textContent = 'Good';
+            status.className = 'status good';
+            log(`Storage: ${localItems} local items, ${sessionItems} session items`, 'info');
+        };
+
+        const clearAllCaches = async () => {
+            log('Starting cache clear...', 'info');
+            
+            if ('caches' in window) {
+                const cacheNames = await caches.keys();
+                for (let name of cacheNames) {
+                    await caches.delete(name);
+                    log(`Deleted cache: ${name}`, 'success');
+                }
+            }
+            
+            localStorage.clear();
+            sessionStorage.clear();
+            log('Cleared localStorage and sessionStorage', 'success');
+            
+            setTimeout(() => {
+                log('Cache clear complete! Reloading...', 'success');
+                window.location.reload();
+            }, 1000);
+        };
+
+        const unregisterServiceWorker = async () => {
+            if ('serviceWorker' in navigator) {
+                const registrations = await navigator.serviceWorker.getRegistrations();
+                for (let registration of registrations) {
+                    await registration.unregister();
+                    log('Service worker unregistered', 'success');
+                }
+                setTimeout(() => window.location.reload(), 1000);
+            }
+        };
+
+        const testCSRF = () => {
+            const token = document.querySelector('meta[name="csrf-token"]');
+            if (token) {
+                log('CSRF Test: Token found', 'success');
+                log(`Token value: ${token.content.substring(0, 20)}...`, 'info');
+                log('You can now submit forms', 'success');
+            } else {
+                log('CSRF Test: Token NOT found', 'error');
+                log('Forms will fail with 419 errors', 'error');
+            }
+        };
+
+        const downloadReport = () => {
+            const report = {
+                timestamp: new Date().toISOString(),
+                csrf: {
+                    present: !!document.querySelector('meta[name="csrf-token"]'),
+                    token: document.querySelector('meta[name="csrf-token"]')?.content
+                },
+                userAgent: navigator.userAgent,
+                url: window.location.href
+            };
+            
+            const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `csrf-diagnostic-${Date.now()}.json`;
+            a.click();
+            log('Report downloaded', 'success');
+        };
+
+        // Run diagnostics on load
+        window.addEventListener('load', () => {
+            log('Running diagnostics...', 'info');
+            checkCSRF();
+            checkServiceWorker();
+            checkCache();
+            checkStorage();
+            log('Diagnostics complete', 'success');
+        });
+    </script>
+</body>
+</html>

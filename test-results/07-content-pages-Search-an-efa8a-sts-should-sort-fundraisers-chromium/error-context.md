@@ -1,0 +1,876 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Stack" [ref=e9] [cursor=pointer]:
+              - /url: "#stack"
+              - button "Stack" [ref=e10]:
+                - img [ref=e12]
+                - text: Stack
+          - listitem [ref=e14]:
+            - link "Context" [ref=e15] [cursor=pointer]:
+              - /url: "#context"
+              - button "Context" [ref=e16]:
+                - img [ref=e18]
+                - text: Context
+          - listitem [ref=e20]:
+            - link "Debug" [ref=e21] [cursor=pointer]:
+              - /url: "#debug"
+              - button "Debug" [ref=e22]:
+                - img [ref=e24]
+                - text: Debug
+          - listitem [ref=e26]:
+            - link "Flare" [ref=e27] [cursor=pointer]:
+              - /url: https://flareapp.io/?utm_campaign=ignition&utm_source=ignition
+              - button "Flare" [ref=e28]:
+                - img [ref=e30]
+                - text: Flare
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link "Share" [ref=e37] [cursor=pointer]:
+              - /url: "#share"
+              - button "Share" [ref=e38]:
+                - img [ref=e40]
+                - text: Share
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Share with Flare" [level=4]
+                  - link "Docs":
+                    - /url: https://flareapp.io/docs/ignition/introducing-ignition/sharing-errors?utm_campaign=ignition&utm_source=ignition
+                    - text: Docs
+                    - img
+                - list:
+                  - listitem:
+                    - generic:
+                      - checkbox "Stack" [checked]
+                      - generic: Stack
+                  - listitem:
+                    - generic:
+                      - checkbox "Context" [checked]
+                      - generic: Context
+                  - listitem:
+                    - generic:
+                      - checkbox "Debug" [checked]
+                      - generic: Debug
+                - generic:
+                  - button "Create Share":
+                    - img
+                    - text: Create Share
+          - listitem [ref=e42]:
+            - link "Docs" [ref=e43] [cursor=pointer]:
+              - /url: https://laravel.com/docs/
+              - button "Docs" [ref=e44]:
+                - img [ref=e46]
+                - text: Docs
+          - listitem [ref=e48]:
+            - link [ref=e49] [cursor=pointer]:
+              - /url: "#settings"
+              - button [ref=e50]:
+                - img [ref=e52]
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Ignition Settings" [level=4]
+                  - link "Docs":
+                    - /url: https://flareapp.io/ignition?utm_campaign=ignition&utm_source=ignition
+                    - text: Docs
+                    - img
+                - generic:
+                  - text: Editor
+                  - generic:
+                    - combobox "Editor":
+                      - option "Clipboard"
+                      - option "Sublime"
+                      - option "TextMate"
+                      - option "Emacs"
+                      - option "MacVim"
+                      - option "PhpStorm" [selected]
+                      - option "PHPStorm Remote"
+                      - option "Idea"
+                      - option "VS Code"
+                      - option "VS Code Insiders"
+                      - option "VS Code Remote"
+                      - option "VS Code Insiders Remote"
+                      - option "VS Codium"
+                      - option "Atom"
+                      - option "Nova"
+                      - option "NetBeans"
+                      - option "Xdebug"
+                    - generic:
+                      - img
+                - generic:
+                  - text: Theme
+                  - button "auto":
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                        - generic:
+                          - generic:
+                            - img
+                        - generic:
+                          - generic:
+                            - img
+                      - generic: auto
+                - generic:
+                  - button "Save settings"
+                - paragraph:
+                  - text: Settings will be saved locally in
+                  - code: ~/.ignition.json
+                  - text: .
+      - link "Attempt to read property \"banner\" on null" [ref=e56] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=e57]: Attempt to read property "banner" on null
+  - main [ref=e58]:
+    - main [ref=e62]:
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e68]: ErrorException
+          - generic [ref=e69]:
+            - generic [ref=e70]: PHP 8.3.6
+            - generic [ref=e71]:
+              - img [ref=e72]
+              - text: 10.50.0
+        - generic [ref=e75]: Attempt to read property "banner" on null
+    - generic [ref=e78]:
+      - complementary [ref=e79]:
+        - generic [ref=e80]:
+          - button "Expand vendor frames" [ref=e82] [cursor=pointer]:
+            - generic [ref=e83]:
+              - img [ref=e84]
+              - img [ref=e86]
+            - text: Expand vendor frames
+          - list [ref=e89]:
+            - listitem [ref=e90]:
+              - generic [ref=e92]:
+                - generic [ref=e93]: Illuminate
+                - generic [ref=e94]: \
+                - generic [ref=e95]: Foundation
+                - generic [ref=e96]: \
+                - generic [ref=e97]: Bootstrap
+                - generic [ref=e98]: \
+                - generic [ref=e99]: HandleExceptions
+                - generic [ref=e100]: ": 4"
+              - generic [ref=e101]: handleError
+            - listitem [ref=e102]
+            - listitem [ref=e103] [cursor=pointer]:
+              - text: 1 vendor frame
+              - img [ref=e104]
+            - listitem [ref=e106] [cursor=pointer]:
+              - generic [ref=e108]:
+                - generic [ref=e109]: resources
+                - generic [ref=e110]: /
+                - generic [ref=e111]: views
+                - generic [ref=e112]: /
+                - generic [ref=e113]: front
+                - generic [ref=e114]: /
+                - generic [ref=e115]: fundraisers
+                - generic [ref=e116]: /
+                - generic [ref=e117]: index.blade
+                - generic [ref=e118]: .php
+                - generic [ref=e119]: ": 4"
+              - generic [ref=e120]: require
+            - listitem [ref=e121] [cursor=pointer]:
+              - text: 50 vendor frames
+              - img [ref=e122]
+            - listitem [ref=e124] [cursor=pointer]:
+              - generic [ref=e126]:
+                - generic [ref=e127]: public
+                - generic [ref=e128]: /
+                - generic [ref=e129]: index
+                - generic [ref=e130]: .php
+                - generic [ref=e131]: ": 51"
+              - generic [ref=e132]: require_once
+            - listitem [ref=e133] [cursor=pointer]:
+              - text: 1 vendor frame
+              - img [ref=e134]
+      - generic [ref=e136]:
+        - 'link "resources / views / front / fundraisers / index.blade .php : 4" [ref=e138] [cursor=pointer]':
+          - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=4
+          - generic [ref=e139]:
+            - generic [ref=e140]: resources
+            - generic [ref=e141]: /
+            - generic [ref=e142]: views
+            - generic [ref=e143]: /
+            - generic [ref=e144]: front
+            - generic [ref=e145]: /
+            - generic [ref=e146]: fundraisers
+            - generic [ref=e147]: /
+            - generic [ref=e148]: index.blade
+            - generic [ref=e149]: .php
+            - generic [ref=e150]: ": 4"
+        - main [ref=e151]:
+          - navigation [ref=e152]:
+            - generic [ref=e153]:
+              - paragraph [ref=e154]: "1"
+              - paragraph [ref=e155]: "2"
+              - paragraph [ref=e156]: "3"
+              - paragraph [ref=e157]: "4"
+              - paragraph [ref=e158]: "5"
+              - paragraph [ref=e159]: "6"
+              - paragraph [ref=e160]: "7"
+              - paragraph [ref=e161]: "8"
+              - paragraph [ref=e162]: "9"
+              - paragraph [ref=e163]: "10"
+              - paragraph [ref=e164]: "11"
+              - paragraph [ref=e165]: "12"
+              - paragraph [ref=e166]: "13"
+              - paragraph [ref=e167]: "14"
+              - paragraph [ref=e168]: "15"
+              - paragraph [ref=e169]: "16"
+              - paragraph [ref=e170]: "17"
+              - paragraph [ref=e171]: "18"
+              - paragraph [ref=e172]: "19"
+              - paragraph [ref=e173]: "20"
+              - paragraph [ref=e174]: "21"
+              - paragraph [ref=e175]: "22"
+              - paragraph [ref=e176]: "23"
+              - paragraph [ref=e177]: "24"
+              - paragraph [ref=e178]: "25"
+              - paragraph [ref=e179]: "26"
+              - paragraph [ref=e180]: "27"
+              - paragraph [ref=e181]: "28"
+              - paragraph [ref=e182]: "29"
+              - paragraph [ref=e183]: "30"
+          - code [ref=e186]:
+            - generic [ref=e187]:
+              - link [ref=e188] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=1
+                - button [ref=e189]:
+                  - img [ref=e190]
+              - generic [ref=e193]: "@extends('front.layouts.app')"
+            - link [ref=e195] [cursor=pointer]:
+              - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=2
+              - button [ref=e196]:
+                - img [ref=e197]
+            - generic [ref=e200]:
+              - link [ref=e201] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=3
+                - button [ref=e202]:
+                  - img [ref=e203]
+              - generic [ref=e206]: "@section('main_content')"
+            - generic [ref=e207]:
+              - link [ref=e208] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=4
+                - button [ref=e209]:
+                  - img [ref=e210]
+              - generic [ref=e213]: "<div class=\"page-top\" style=\"background-image: url({{ asset('uploads/'.$global_setting_data->banner) }})\">"
+            - generic [ref=e214]:
+              - link [ref=e215] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=5
+                - button [ref=e216]:
+                  - img [ref=e217]
+              - generic [ref=e220]: <div class="container">
+            - generic [ref=e221]:
+              - link [ref=e222] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=6
+                - button [ref=e223]:
+                  - img [ref=e224]
+              - generic [ref=e227]: <div class="row">
+            - generic [ref=e228]:
+              - link [ref=e229] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=7
+                - button [ref=e230]:
+                  - img [ref=e231]
+              - generic [ref=e234]: <div class="col-md-12">
+            - generic [ref=e235]:
+              - link [ref=e236] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=8
+                - button [ref=e237]:
+                  - img [ref=e238]
+              - generic [ref=e241]: <h2>Fundraisers</h2>
+            - generic [ref=e242]:
+              - link [ref=e243] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=9
+                - button [ref=e244]:
+                  - img [ref=e245]
+              - generic [ref=e248]: <div class="breadcrumb-container">
+            - generic [ref=e249]:
+              - link [ref=e250] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=10
+                - button [ref=e251]:
+                  - img [ref=e252]
+              - generic [ref=e255]: <ol class="breadcrumb">
+            - generic [ref=e256]:
+              - link [ref=e257] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=11
+                - button [ref=e258]:
+                  - img [ref=e259]
+              - generic [ref=e262]: "<li class=\"breadcrumb-item\"><a href=\"{{ route('home') }}\">Home</a></li>"
+            - generic [ref=e263]:
+              - link [ref=e264] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=12
+                - button [ref=e265]:
+                  - img [ref=e266]
+              - generic [ref=e269]: <li class="breadcrumb-item active">Fundraisers</li>
+            - generic [ref=e270]:
+              - link [ref=e271] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=13
+                - button [ref=e272]:
+                  - img [ref=e273]
+              - generic [ref=e276]: </ol>
+            - generic [ref=e277]:
+              - link [ref=e278] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=14
+                - button [ref=e279]:
+                  - img [ref=e280]
+              - generic [ref=e283]: </div>
+            - generic [ref=e284]:
+              - link [ref=e285] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=15
+                - button [ref=e286]:
+                  - img [ref=e287]
+              - generic [ref=e290]: </div>
+            - generic [ref=e291]:
+              - link [ref=e292] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=16
+                - button [ref=e293]:
+                  - img [ref=e294]
+              - generic [ref=e297]: </div>
+            - generic [ref=e298]:
+              - link [ref=e299] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=17
+                - button [ref=e300]:
+                  - img [ref=e301]
+              - generic [ref=e304]: </div>
+            - generic [ref=e305]:
+              - link [ref=e306] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=18
+                - button [ref=e307]:
+                  - img [ref=e308]
+              - generic [ref=e311]: </div>
+            - link [ref=e313] [cursor=pointer]:
+              - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=19
+              - button [ref=e314]:
+                - img [ref=e315]
+            - generic [ref=e318]:
+              - link [ref=e319] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=20
+                - button [ref=e320]:
+                  - img [ref=e321]
+              - generic [ref=e324]: <div class="fundraiser pt_70">
+            - generic [ref=e325]:
+              - link [ref=e326] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=21
+                - button [ref=e327]:
+                  - img [ref=e328]
+              - generic [ref=e331]: <div class="container">
+            - generic [ref=e332]:
+              - link [ref=e333] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=22
+                - button [ref=e334]:
+                  - img [ref=e335]
+              - generic [ref=e338]: <div class="row">
+            - generic [ref=e339]:
+              - link [ref=e340] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=23
+                - button [ref=e341]:
+                  - img [ref=e342]
+              - generic [ref=e345]: <!-- Sidebar -->
+            - generic [ref=e346]:
+              - link [ref=e347] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=24
+                - button [ref=e348]:
+                  - img [ref=e349]
+              - generic [ref=e352]: <div class="col-lg-3 col-md-4">
+            - generic [ref=e353]:
+              - link [ref=e354] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=25
+                - button [ref=e355]:
+                  - img [ref=e356]
+              - generic [ref=e359]: <div class="sidebar">
+            - generic [ref=e360]:
+              - link [ref=e361] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=26
+                - button [ref=e362]:
+                  - img [ref=e363]
+              - generic [ref=e366]: <!-- Search -->
+            - generic [ref=e367]:
+              - link [ref=e368] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=27
+                - button [ref=e369]:
+                  - img [ref=e370]
+              - generic [ref=e373]: <div class="widget mb-4">
+            - generic [ref=e374]:
+              - link [ref=e375] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=28
+                - button [ref=e376]:
+                  - img [ref=e377]
+              - generic [ref=e380]: <h4>Search Fundraisers</h4>
+            - generic [ref=e381]:
+              - link [ref=e382] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=29
+                - button [ref=e383]:
+                  - img [ref=e384]
+              - generic [ref=e387]: "<form action=\"{{ route('fundraisers') }}\" method=\"GET\">"
+            - generic [ref=e388]:
+              - link [ref=e389] [cursor=pointer]:
+                - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=30
+                - button [ref=e390]:
+                  - img [ref=e391]
+              - generic [ref=e394]: <div class="input-group">
+    - generic [ref=e396]:
+      - navigation [ref=e397]:
+        - list [ref=e399]:
+          - listitem [ref=e400]:
+            - link "Request" [ref=e401] [cursor=pointer]:
+              - /url: "#context-request"
+            - list [ref=e402]:
+              - listitem [ref=e403]:
+                - link "Browser" [ref=e404] [cursor=pointer]:
+                  - /url: "#context-request-browser"
+                  - img [ref=e406]
+                  - generic [ref=e408]: Browser
+              - listitem [ref=e409]:
+                - link "Headers" [ref=e410] [cursor=pointer]:
+                  - /url: "#context-request-headers"
+                  - img [ref=e412]
+                  - generic [ref=e414]: Headers
+              - listitem [ref=e415]:
+                - link "Body" [ref=e416] [cursor=pointer]:
+                  - /url: "#context-request-body"
+                  - img [ref=e418]
+                  - generic [ref=e420]: Body
+          - listitem [ref=e421]:
+            - link "App" [ref=e422] [cursor=pointer]:
+              - /url: "#context-app"
+            - list [ref=e423]:
+              - listitem [ref=e424]:
+                - link "Routing" [ref=e425] [cursor=pointer]:
+                  - /url: "#context-app-routing"
+                  - img [ref=e427]
+                  - generic [ref=e429]: Routing
+              - listitem [ref=e430]:
+                - link "Views" [ref=e431] [cursor=pointer]:
+                  - /url: "#context-app-views"
+                  - img [ref=e433]
+                  - generic [ref=e435]: Views
+          - listitem [ref=e436]:
+            - link "Context" [ref=e437] [cursor=pointer]:
+              - /url: "#context-context"
+            - list [ref=e438]:
+              - listitem [ref=e439]:
+                - link "Versions" [ref=e440] [cursor=pointer]:
+                  - /url: "#context-context-versions"
+                  - img [ref=e442]
+                  - generic [ref=e444]: Versions
+      - generic [ref=e445]:
+        - generic [ref=e446]:
+          - heading "Request" [level=2] [ref=e447]
+          - generic [ref=e448]:
+            - generic [ref=e449]:
+              - generic [ref=e450]:
+                - generic [ref=e451]: http://127.0.0.1:8000/fundraisers
+                - generic [ref=e452]: GET
+              - generic [ref=e454] [cursor=pointer]:
+                - code [ref=e457]:
+                  - code [ref=e459]: "curl \"http://127.0.0.1:8000/fundraisers\" \\ -X GET \\ -H 'host: 127.0.0.1:8000' \\ -H 'connection: keep-alive' \\ -H 'sec-ch-ua: \"HeadlessChrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"' \\ -H 'sec-ch-ua-mobile: ?0' \\ -H 'sec-ch-ua-platform: \"Windows\"' \\ -H 'upgrade-insecure-requests: 1' \\ -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.7499.4 Safari/537.36' \\ -H 'accept-language: en-US' \\ -H 'accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' \\ -H 'sec-fetch-site: none' \\ -H 'sec-fetch-mode: navigate' \\ -H 'sec-fetch-user: ?1' \\ -H 'sec-fetch-dest: document' \\ -H 'accept-encoding: gzip, deflate, br, zstd';"
+                - button "Copy to clipboard" [ref=e461]:
+                  - img [ref=e462]
+                - button [ref=e464]:
+                  - img [ref=e465]
+            - generic [ref=e467]:
+              - heading "Browser" [level=1] [ref=e468]:
+                - text: Browser
+                - img [ref=e470]
+              - generic [ref=e472]:
+                - code [ref=e475]: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.7499.4 Safari/537.36
+                - button "Copy to clipboard" [ref=e477] [cursor=pointer]:
+                  - img [ref=e478]
+            - generic [ref=e480]:
+              - heading "Headers" [level=1] [ref=e481]:
+                - text: Headers
+                - img [ref=e483]
+              - generic [ref=e485]:
+                - generic [ref=e486]:
+                  - term [ref=e487]: host
+                  - definition [ref=e488]:
+                    - generic [ref=e489]:
+                      - code [ref=e492]: 127.0.0.1:8000
+                      - button "Copy to clipboard" [ref=e494] [cursor=pointer]:
+                        - img [ref=e495]
+                - generic [ref=e497]:
+                  - term [ref=e498]: connection
+                  - definition [ref=e499]:
+                    - generic [ref=e500]:
+                      - code [ref=e503]: keep-alive
+                      - button "Copy to clipboard" [ref=e505] [cursor=pointer]:
+                        - img [ref=e506]
+                - generic [ref=e508]:
+                  - term [ref=e509]: sec-ch-ua
+                  - definition [ref=e510]:
+                    - generic [ref=e511]:
+                      - code [ref=e514]: "\"HeadlessChrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+                      - button "Copy to clipboard" [ref=e516] [cursor=pointer]:
+                        - img [ref=e517]
+                - generic [ref=e519]:
+                  - term [ref=e520]: sec-ch-ua-mobile
+                  - definition [ref=e521]:
+                    - generic [ref=e522]:
+                      - code [ref=e525]: "?0"
+                      - button "Copy to clipboard" [ref=e527] [cursor=pointer]:
+                        - img [ref=e528]
+                - generic [ref=e530]:
+                  - term [ref=e531]: sec-ch-ua-platform
+                  - definition [ref=e532]:
+                    - generic [ref=e533]:
+                      - code [ref=e536]: "\"Windows\""
+                      - button "Copy to clipboard" [ref=e538] [cursor=pointer]:
+                        - img [ref=e539]
+                - generic [ref=e541]:
+                  - term [ref=e542]: upgrade-insecure-requests
+                  - definition [ref=e543]:
+                    - generic [ref=e544]:
+                      - code [ref=e547]: "1"
+                      - button "Copy to clipboard" [ref=e549] [cursor=pointer]:
+                        - img [ref=e550]
+                - generic [ref=e552]:
+                  - term [ref=e553]: user-agent
+                  - definition [ref=e554]:
+                    - generic [ref=e555]:
+                      - code [ref=e558]: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.7499.4 Safari/537.36
+                      - button "Copy to clipboard" [ref=e560] [cursor=pointer]:
+                        - img [ref=e561]
+                - generic [ref=e563]:
+                  - term [ref=e564]: accept-language
+                  - definition [ref=e565]:
+                    - generic [ref=e566]:
+                      - code [ref=e569]: en-US
+                      - button "Copy to clipboard" [ref=e571] [cursor=pointer]:
+                        - img [ref=e572]
+                - generic [ref=e574]:
+                  - term [ref=e575]: accept
+                  - definition [ref=e576]:
+                    - generic [ref=e577]:
+                      - code [ref=e580]: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+                      - button "Copy to clipboard" [ref=e582] [cursor=pointer]:
+                        - img [ref=e583]
+                - generic [ref=e585]:
+                  - term [ref=e586]: sec-fetch-site
+                  - definition [ref=e587]:
+                    - generic [ref=e588]:
+                      - code [ref=e591]: none
+                      - button "Copy to clipboard" [ref=e593] [cursor=pointer]:
+                        - img [ref=e594]
+                - generic [ref=e596]:
+                  - term [ref=e597]: sec-fetch-mode
+                  - definition [ref=e598]:
+                    - generic [ref=e599]:
+                      - code [ref=e602]: navigate
+                      - button "Copy to clipboard" [ref=e604] [cursor=pointer]:
+                        - img [ref=e605]
+                - generic [ref=e607]:
+                  - term [ref=e608]: sec-fetch-user
+                  - definition [ref=e609]:
+                    - generic [ref=e610]:
+                      - code [ref=e613]: "?1"
+                      - button "Copy to clipboard" [ref=e615] [cursor=pointer]:
+                        - img [ref=e616]
+                - generic [ref=e618]:
+                  - term [ref=e619]: sec-fetch-dest
+                  - definition [ref=e620]:
+                    - generic [ref=e621]:
+                      - code [ref=e624]: document
+                      - button "Copy to clipboard" [ref=e626] [cursor=pointer]:
+                        - img [ref=e627]
+                - generic [ref=e629]:
+                  - term [ref=e630]: accept-encoding
+                  - definition [ref=e631]:
+                    - generic [ref=e632]:
+                      - code [ref=e635]: gzip, deflate, br, zstd
+                      - button "Copy to clipboard" [ref=e637] [cursor=pointer]:
+                        - img [ref=e638]
+            - generic [ref=e640]:
+              - heading "Body" [level=1] [ref=e641]:
+                - text: Body
+                - img [ref=e643]
+              - generic [ref=e645]:
+                - code [ref=e648]: "[]"
+                - button "Copy to clipboard" [ref=e650] [cursor=pointer]:
+                  - img [ref=e651]
+        - generic [ref=e653]:
+          - heading "App" [level=2] [ref=e654]
+          - generic [ref=e655]:
+            - generic [ref=e656]:
+              - heading "Routing" [level=1] [ref=e657]:
+                - text: Routing
+                - img [ref=e659]
+              - generic [ref=e661]:
+                - generic [ref=e662]:
+                  - term [ref=e663]: Controller
+                  - definition [ref=e664]:
+                    - generic [ref=e665]:
+                      - code [ref=e668]: App\Http\Controllers\Front\FundraiserController@index
+                      - button "Copy to clipboard" [ref=e670] [cursor=pointer]:
+                        - img [ref=e671]
+                - generic [ref=e673]:
+                  - term [ref=e674]: Route name
+                  - definition [ref=e675]:
+                    - generic [ref=e676]:
+                      - code [ref=e679]: fundraisers
+                      - button "Copy to clipboard" [ref=e681] [cursor=pointer]:
+                        - img [ref=e682]
+                - generic [ref=e684]:
+                  - term [ref=e685]: Middleware
+                  - definition [ref=e686]:
+                    - list [ref=e687]:
+                      - listitem [ref=e688]:
+                        - generic [ref=e689]:
+                          - code [ref=e692]: web
+                          - button "Copy to clipboard" [ref=e694] [cursor=pointer]:
+                            - img [ref=e695]
+            - generic [ref=e697]:
+              - heading "Views" [level=1] [ref=e698]:
+                - text: Views
+                - img [ref=e700]
+              - generic [ref=e702]:
+                - generic [ref=e703]:
+                  - term [ref=e704]: View
+                  - definition [ref=e705]:
+                    - link "resources / views / front / fundraisers / index.blade .php" [ref=e706] [cursor=pointer]:
+                      - /url: phpstorm://open?file=%2Fhome%2Flabs%2FDesktop%2Finfinityloop%2Fnon_profit_charity_website%2Fcharity_project%2Fresources%2Fviews%2Ffront%2Ffundraisers%2Findex.blade.php&line=1
+                      - generic [ref=e707]:
+                        - generic [ref=e708]: resources
+                        - generic [ref=e709]: /
+                        - generic [ref=e710]: views
+                        - generic [ref=e711]: /
+                        - generic [ref=e712]: front
+                        - generic [ref=e713]: /
+                        - generic [ref=e714]: fundraisers
+                        - generic [ref=e715]: /
+                        - generic [ref=e716]: index.blade
+                        - generic [ref=e717]: .php
+                - generic [ref=e718]:
+                  - term [ref=e719]: Data
+                  - definition
+        - generic [ref=e720]:
+          - heading "Context" [level=2] [ref=e721]
+          - generic [ref=e723]:
+            - heading "Versions" [level=1] [ref=e724]:
+              - text: Versions
+              - img [ref=e726]
+            - generic [ref=e728]:
+              - generic [ref=e729]:
+                - term [ref=e730]: Php Version
+                - definition [ref=e731]:
+                  - generic [ref=e732]:
+                    - code [ref=e735]: 8.3.6
+                    - button "Copy to clipboard" [ref=e737] [cursor=pointer]:
+                      - img [ref=e738]
+              - generic [ref=e740]:
+                - term [ref=e741]: Laravel Version
+                - definition [ref=e742]:
+                  - generic [ref=e743]:
+                    - code [ref=e746]: 10.50.0
+                    - button "Copy to clipboard" [ref=e748] [cursor=pointer]:
+                      - img [ref=e749]
+              - generic [ref=e751]:
+                - term [ref=e752]: Laravel Locale
+                - definition [ref=e753]:
+                  - generic [ref=e754]:
+                    - code [ref=e757]: en
+                    - button "Copy to clipboard" [ref=e759] [cursor=pointer]:
+                      - img [ref=e760]
+              - generic [ref=e762]:
+                - term [ref=e763]: Laravel Config Cached
+                - definition [ref=e764]:
+                  - generic [ref=e765]:
+                    - img [ref=e766]
+                    - generic [ref=e768]: "false"
+              - generic [ref=e769]:
+                - term [ref=e770]: App Debug
+                - definition [ref=e771]:
+                  - generic [ref=e772]:
+                    - img [ref=e773]
+                    - generic [ref=e775]: "true"
+              - generic [ref=e776]:
+                - term [ref=e777]: App Env
+                - definition [ref=e778]:
+                  - generic [ref=e779]:
+                    - code [ref=e782]: http://127.0.0.1:8000
+                    - button "Copy to clipboard" [ref=e784] [cursor=pointer]:
+                      - img [ref=e785]
+    - generic [ref=e788]:
+      - navigation:
+        - list [ref=e789]:
+          - listitem [ref=e790]:
+            - button "8 Queries" [ref=e791] [cursor=pointer]:
+              - generic [ref=e792]: "8"
+              - generic [ref=e793]: Queries
+      - generic [ref=e794]:
+        - generic [ref=e795]:
+          - generic [ref=e796]:
+            - generic [ref=e797]: 9:26:01 AM
+            - generic [ref=e798]:
+              - img "Runtime" [ref=e799]
+              - text: 1.52ms
+            - generic [ref=e801]:
+              - img "Connection" [ref=e802]
+              - text: sqlite
+          - generic [ref=e805] [cursor=pointer]:
+            - code [ref=e808]:
+              - code [ref=e810]: select name from sqlite_master where type = 'table' and name not like 'sqlite_%' order by name
+            - button "Copy to clipboard" [ref=e812]:
+              - img [ref=e813]
+            - button [ref=e815]:
+              - img [ref=e816]
+        - generic [ref=e818]:
+          - generic [ref=e819]:
+            - generic [ref=e820]: 9:26:01 AM
+            - generic [ref=e821]:
+              - img "Runtime" [ref=e822]
+              - text: 0.17ms
+            - generic [ref=e824]:
+              - img "Connection" [ref=e825]
+              - text: sqlite
+          - generic [ref=e828]:
+            - generic [ref=e829] [cursor=pointer]:
+              - code [ref=e832]:
+                - code [ref=e834]: select * from "settings" where "id" = 1 limit 1
+              - button "Copy to clipboard" [ref=e836]:
+                - img [ref=e837]
+              - button [ref=e839]:
+                - img [ref=e840]
+            - button "1 query parameter" [ref=e843] [cursor=pointer]:
+              - img [ref=e844]
+              - text: 1 query parameter
+        - generic [ref=e846]:
+          - generic [ref=e847]:
+            - generic [ref=e848]: 9:26:01 AM
+            - generic [ref=e849]:
+              - img "Runtime" [ref=e850]
+              - text: 0.23ms
+            - generic [ref=e852]:
+              - img "Connection" [ref=e853]
+              - text: sqlite
+          - generic [ref=e856]:
+            - generic [ref=e857] [cursor=pointer]:
+              - code [ref=e860]:
+                - code [ref=e862]: select * from "fundraiser_categories" where "is_active" = true order by "order" asc
+              - button "Copy to clipboard" [ref=e864]:
+                - img [ref=e865]
+              - button [ref=e867]:
+                - img [ref=e868]
+            - button "1 query parameter" [ref=e871] [cursor=pointer]:
+              - img [ref=e872]
+              - text: 1 query parameter
+        - generic [ref=e874]:
+          - generic [ref=e875]:
+            - generic [ref=e876]: 9:26:01 AM
+            - generic [ref=e877]:
+              - img "Runtime" [ref=e878]
+              - text: 0.17ms
+            - generic [ref=e880]:
+              - img "Connection" [ref=e881]
+              - text: sqlite
+          - generic [ref=e884]:
+            - generic [ref=e885] [cursor=pointer]:
+              - code [ref=e888]:
+                - code [ref=e890]: select count(*) as aggregate from "fundraisers" where "status" = active and "fundraisers"."deleted_at" is null
+              - button "Copy to clipboard" [ref=e892]:
+                - img [ref=e893]
+              - button [ref=e895]:
+                - img [ref=e896]
+            - button "1 query parameter" [ref=e899] [cursor=pointer]:
+              - img [ref=e900]
+              - text: 1 query parameter
+        - generic [ref=e902]:
+          - generic [ref=e903]:
+            - generic [ref=e904]: 9:26:01 AM
+            - generic [ref=e905]:
+              - img "Runtime" [ref=e906]
+              - text: 0.25ms
+            - generic [ref=e908]:
+              - img "Connection" [ref=e909]
+              - text: sqlite
+          - generic [ref=e912]:
+            - generic [ref=e913] [cursor=pointer]:
+              - code [ref=e916]:
+                - code [ref=e918]: select * from "fundraisers" where "status" = active and "fundraisers"."deleted_at" is null order by "created_at" desc, "is_featured" desc limit 12 offset 0
+              - button "Copy to clipboard" [ref=e920]:
+                - img [ref=e921]
+              - button [ref=e923]:
+                - img [ref=e924]
+            - button "1 query parameter" [ref=e927] [cursor=pointer]:
+              - img [ref=e928]
+              - text: 1 query parameter
+        - generic [ref=e930]:
+          - generic [ref=e931]:
+            - generic [ref=e932]: 9:26:01 AM
+            - generic [ref=e933]:
+              - img "Runtime" [ref=e934]
+              - text: 0.15ms
+            - generic [ref=e936]:
+              - img "Connection" [ref=e937]
+              - text: sqlite
+          - generic [ref=e940] [cursor=pointer]:
+            - code [ref=e943]:
+              - code [ref=e945]: select * from "users" where "users"."id" in (2)
+            - button "Copy to clipboard" [ref=e947]:
+              - img [ref=e948]
+            - button [ref=e950]:
+              - img [ref=e951]
+        - generic [ref=e953]:
+          - generic [ref=e954]:
+            - generic [ref=e955]: 9:26:01 AM
+            - generic [ref=e956]:
+              - img "Runtime" [ref=e957]
+              - text: 0.12ms
+            - generic [ref=e959]:
+              - img "Connection" [ref=e960]
+              - text: sqlite
+          - generic [ref=e963] [cursor=pointer]:
+            - code [ref=e966]:
+              - code [ref=e968]: select * from "fundraiser_categories" where "fundraiser_categories"."id" in (1)
+            - button "Copy to clipboard" [ref=e970]:
+              - img [ref=e971]
+            - button [ref=e973]:
+              - img [ref=e974]
+        - generic [ref=e976]:
+          - generic [ref=e977]:
+            - generic [ref=e978]: 9:26:01 AM
+            - generic [ref=e979]:
+              - img "Runtime" [ref=e980]
+              - text: 0.23ms
+            - generic [ref=e982]:
+              - img "Connection" [ref=e983]
+              - text: sqlite
+          - generic [ref=e986]:
+            - generic [ref=e987] [cursor=pointer]:
+              - code [ref=e990]:
+                - code [ref=e992]: select * from "fundraisers" where "status" = active and "is_featured" = true and "fundraisers"."deleted_at" is null limit 5
+              - button "Copy to clipboard" [ref=e994]:
+                - img [ref=e995]
+              - button [ref=e997]:
+                - img [ref=e998]
+            - button "2 query parameters" [ref=e1001] [cursor=pointer]:
+              - img [ref=e1002]
+              - text: 2 query parameters
+    - generic [ref=e1006]:
+      - generic [ref=e1007]:
+        - generic [ref=e1008]:
+          - heading "Flare is your error page for production." [level=2] [ref=e1009]
+          - paragraph [ref=e1010]:
+            - text: Start tracking errors in your application within minutes with Flare.
+            - text: Flare provides exceptional error monitoring designed specifically for Laravel applications.
+          - generic [ref=e1011]:
+            - link "Learn more" [ref=e1012] [cursor=pointer]:
+              - /url: https://flareapp.io/?utm_campaign=ignition&utm_source=ignition
+              - text: Learn more →
+            - generic [ref=e1013]:
+              - text: Use code
+              - code [ref=e1014]: IGNITION
+              - text: for 50% off your first month.
+        - generic [ref=e1015]:
+          - img [ref=e1016]
+          - img [ref=e1024]
+      - img [ref=e1032]
+      - img [ref=e1034]
+```

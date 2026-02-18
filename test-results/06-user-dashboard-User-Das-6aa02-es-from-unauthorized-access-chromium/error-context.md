@@ -1,0 +1,129 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - list
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link " Dashboard" [ref=e9] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/user/dashboard
+          - generic [ref=e10]: 
+          - text: Dashboard
+  - navigation [ref=e14]:
+    - link "Charity Fundraising Platform" [ref=e15] [cursor=pointer]:
+      - /url: http://127.0.0.1:8000
+    - list [ref=e17]:
+      - listitem [ref=e18]:
+        - link "Home" [ref=e19] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+      - listitem [ref=e20]:
+        - link "About" [ref=e21] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/about
+      - listitem [ref=e22]:
+        - link "Events" [ref=e23] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/events
+      - listitem [ref=e24]:
+        - link "Causes" [ref=e25] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/causes
+      - listitem [ref=e26]:
+        - link "Fundraisers" [ref=e27] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/fundraisers
+      - listitem [ref=e28]:
+        - link "Impact" [ref=e29] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/impact
+      - listitem [ref=e30]:
+        - link "Volunteers" [ref=e31] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/volunteers
+      - listitem [ref=e32]:
+        - button "Gallery" [ref=e33] [cursor=pointer]
+      - listitem [ref=e34]:
+        - link "FAQ" [ref=e35] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/faqs
+      - listitem [ref=e36]:
+        - link "Blog" [ref=e37] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/blog
+      - listitem [ref=e38]:
+        - link "Contact" [ref=e39] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/contact
+  - generic [ref=e43]:
+    - heading "Verify Email" [level=2] [ref=e44]
+    - list [ref=e46]:
+      - listitem [ref=e47]:
+        - link "Home" [ref=e48] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000
+      - listitem [ref=e49]: "> Verify Email"
+  - generic [ref=e53]:
+    - paragraph [ref=e54]: Thanks for signing up! Before getting started, could you verify your email address by clicking on the link we just emailed to you? If you did not receive the email, we will gladly send you another.
+    - button "Resend Verification Email" [ref=e56] [cursor=pointer]
+    - button "Log Out" [ref=e58] [cursor=pointer]
+  - generic [ref=e61]:
+    - generic [ref=e63]:
+      - heading "Important Pages" [level=2] [ref=e64]
+      - list [ref=e65]:
+        - listitem [ref=e66]:
+          - link " Home" [ref=e67] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000
+            - generic [ref=e68]: 
+            - text: Home
+        - listitem [ref=e69]:
+          - link " Causes" [ref=e70] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/causes
+            - generic [ref=e71]: 
+            - text: Causes
+        - listitem [ref=e72]:
+          - link " Events" [ref=e73] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/events
+            - generic [ref=e74]: 
+            - text: Events
+        - listitem [ref=e75]:
+          - link " Volunteers" [ref=e76] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/volunteers
+            - generic [ref=e77]: 
+            - text: Volunteers
+        - listitem [ref=e78]:
+          - link " Blog" [ref=e79] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/blog
+            - generic [ref=e80]: 
+            - text: Blog
+    - generic [ref=e82]:
+      - heading "Useful Links" [level=2] [ref=e83]
+      - list [ref=e84]:
+        - listitem [ref=e85]:
+          - link " FAQ" [ref=e86] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/faqs
+            - generic [ref=e87]: 
+            - text: FAQ
+        - listitem [ref=e88]:
+          - link " Terms and Conditions" [ref=e89] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/terms-and-conditions
+            - generic [ref=e90]: 
+            - text: Terms and Conditions
+        - listitem [ref=e91]:
+          - link " Privacy Policy" [ref=e92] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/privacy-policy
+            - generic [ref=e93]: 
+            - text: Privacy Policy
+        - listitem [ref=e94]:
+          - link " About Us" [ref=e95] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/about
+            - generic [ref=e96]: 
+            - text: About Us
+        - listitem [ref=e97]:
+          - link " Contact" [ref=e98] [cursor=pointer]:
+            - /url: http://127.0.0.1:8000/contact
+            - generic [ref=e99]: 
+            - text: Contact
+    - generic [ref=e101]:
+      - heading "Contact" [level=2] [ref=e102]
+      - list
+    - generic [ref=e104]:
+      - heading "Newsletter" [level=2] [ref=e105]
+      - paragraph [ref=e106]: "To get the latest news from our website, please subscribe us here:"
+      - generic [ref=e107]:
+        - textbox "Email Address" [ref=e109]
+        - button "Subscribe Now" [ref=e111] [cursor=pointer]
+  - generic [ref=e116]: © 2026 All Rights Reserved
+  - text: 
+```

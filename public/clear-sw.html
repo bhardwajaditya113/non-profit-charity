@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear Service Worker</title>
+</head>
+<body>
+    <h1>Clearing Service Worker...</h1>
+    <p id="status">Working...</p>
+    <script>
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+            for(let registration of registrations) {
+                registration.unregister();
+            }
+            document.getElementById('status').innerHTML = 'Service Worker cleared! Close this tab and hard refresh the donate page (Ctrl+Shift+R).';
+        });
+        
+        caches.keys().then(function(names) {
+            for (let name of names) {
+                caches.delete(name);
+            }
+            console.log('All caches cleared');
+        });
+    </script>
+</body>
+</html>

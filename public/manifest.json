@@ -1,0 +1,91 @@
+{
+  "name": "Charity Fundraising Platform",
+  "short_name": "Charity",
+  "description": "Empower change through crowdfunding. Create campaigns, donate to causes, and track impact in real-time.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/dist-front/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dist-front/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "finance", "social"],
+  "screenshots": [
+    {
+      "src": "/dist-front/screenshot1.png",
+      "sizes": "1280x720",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Fundraisers",
+      "short_name": "Browse",
+      "description": "View all active fundraising campaigns",
+      "url": "/fundraisers",
+      "icons": [{ "src": "/dist-front/icon-96x96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Create Campaign",
+      "short_name": "Create",
+      "description": "Start a new fundraising campaign",
+      "url": "/fundraiser/create",
+      "icons": [{ "src": "/dist-front/icon-96x96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "My Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your fundraising dashboard",
+      "url": "/user/dashboard",
+      "icons": [{ "src": "/dist-front/icon-96x96.png", "sizes": "96x96" }]
+    }
+  ]
+}
